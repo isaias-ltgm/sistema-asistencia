@@ -26,7 +26,7 @@
  
 
 ### DIAGRAMA DE FIGMA UI/UX
-
+https://www.figma.com/design/XdcCVVSIDctNXRaIeIc6zE/sistema-asistencia-Hipolito?node-id=16-19&t=bTDKEKs3kWHhUGr0-1
 
 ## Base de datos
 ```sql
